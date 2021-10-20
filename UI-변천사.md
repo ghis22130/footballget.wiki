@@ -2,7 +2,7 @@
 
 <img width="400" alt="KakaoTalk_Photo_2021-10-20-15-35-26 007" src="https://user-images.githubusercontent.com/41679458/138040575-fbcad978-8597-4e46-876d-6f92ab832da1.png">
 
-<img width="512" alt="KakaoTalk_Photo_2021-10-20-15-35-26 006" src="https://user-images.githubusercontent.com/41679458/138040573-eadf2f45-5a63-4ef8-9127-b3acd1e02022.png">
+<img width="500" alt="KakaoTalk_Photo_2021-10-20-15-35-26 006" src="https://user-images.githubusercontent.com/41679458/138040573-eadf2f45-5a63-4ef8-9127-b3acd1e02022.png">
 
 <img src = "https://user-images.githubusercontent.com/41679458/138040571-11dbb5bc-647c-4506-886d-d11868f3940b.png" width = "20%">
 
