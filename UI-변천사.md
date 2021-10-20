@@ -18,8 +18,9 @@
 
 ## 2021-10-19
 
-<img src = "https://user-images.githubusercontent.com/41679458/138040549-a6371371-2ddc-448e-8cdc-e81160dcb133.png" width = "20%">
+<img src = "https://user-images.githubusercontent.com/41679458/138040549-a6371371-2ddc-448e-8cdc-e81160dcb133.png" width = "30%">
 
+## 2021-10-20
 ## Maybe Next
 
 <img width="584" alt="KakaoTalk_Photo_2021-10-20-15-35-28" src="https://user-images.githubusercontent.com/41679458/138040576-ecb53ca8-5988-421d-8b2b-d8a19772b247.png">
