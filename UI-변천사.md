@@ -4,7 +4,7 @@
 
 <img width="400" alt="KakaoTalk_Photo_2021-10-20-15-35-26 006" src="https://user-images.githubusercontent.com/41679458/138040573-eadf2f45-5a63-4ef8-9127-b3acd1e02022.png">
 
-<img src = "https://user-images.githubusercontent.com/41679458/138040571-11dbb5bc-647c-4506-886d-d11868f3940b.png" width = "20%">
+<img src = "https://user-images.githubusercontent.com/41679458/138042472-89f4ed37-aeb5-4d84-99f4-e65984e2b882.png" width = "30%" >
 
 ## 2021-10-16
 
@@ -14,13 +14,17 @@
 
 ## 2021-10-18
 
-<img src = "https://user-images.githubusercontent.com/41679458/138040558-197faa9a-29b7-4c5d-92cb-ec19480ee5ea.png" width = "20%">
+<img src = "https://user-images.githubusercontent.com/41679458/138042526-9b6d2efc-d491-4897-878c-6e09761c7804.png" width = "40%">
 
 ## 2021-10-19
 
-<img src = "https://user-images.githubusercontent.com/41679458/138040549-a6371371-2ddc-448e-8cdc-e81160dcb133.png" width = "30%">
+<img src = "https://user-images.githubusercontent.com/41679458/138042455-a62ed950-3068-4a86-ab11-9cc99a2ed69b.png" width = "40%">
 
 ## 2021-10-20
+
+<img src = "https://user-images.githubusercontent.com/41679458/138042650-6922e2d8-a78b-4a91-8675-72cd1651bbf4.jpeg" width = "40%">
+
 ## Maybe Next
 
 <img width="584" alt="KakaoTalk_Photo_2021-10-20-15-35-28" src="https://user-images.githubusercontent.com/41679458/138040576-ecb53ca8-5988-421d-8b2b-d8a19772b247.png">
+
