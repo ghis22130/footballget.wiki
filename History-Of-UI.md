@@ -20,7 +20,7 @@
 
 <img src = "https://user-images.githubusercontent.com/41679458/138042455-a62ed950-3068-4a86-ab11-9cc99a2ed69b.png" width = "40%">
 
-## 2021-10-20
+## 2021-10-20 & Selected UI
 
 <img src = "https://user-images.githubusercontent.com/41679458/138042650-6922e2d8-a78b-4a91-8675-72cd1651bbf4.jpeg" width = "40%">
 
