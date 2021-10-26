@@ -1,6 +1,6 @@
 # 개발 트러불 슈팅 일지
 
-## 두개의 Publisher 처리
+## 두개의 Publisher 처리 [#1](https://github.com/ghis22130/footballget/issues/1)
 
 NextMatchUpData 를 만들기 위해서는 두개의 Task가 필요하며 두개의 Publisher가 생성되게 된다.
 
@@ -31,7 +31,7 @@ NextMatchUpTask().perform(nextMatchUpRequest)
 
 ```
 
-## Widget Refresh의 시간은?
+## Widget Refresh의 시간은? [#2](https://github.com/ghis22130/footballget/issues/2)
 
 Widget의 Refresh 담당은 Provider가 주체하고있다.
 
@@ -144,7 +144,7 @@ TimeLine 설계에 대해서 계속 고민했었는데 그 이유는 몇 분뒤,
 
 서버로부터 받아오는 NextMatchUp에 들어있는 `gameDate: Date` 를 after에 넣어줌으로써 서버요청의 부담을 줄일 수 있었다. 
 
-## Async Image Download
+## Async Image Download [#3](https://github.com/ghis22130/footballget/issues/3)
 
 이게 왜 트러블 슈팅이냐하면..
 
