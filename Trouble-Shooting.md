@@ -144,4 +144,26 @@ TimeLine 설계에 대해서 계속 고민했었는데 그 이유는 몇 분뒤,
 
 서버로부터 받아오는 NextMatchUp에 들어있는 `gameDate: Date` 를 after에 넣어줌으로써 서버요청의 부담을 줄일 수 있었다. 
 
+## Async Image Download
+
+이게 왜 트러블 슈팅이냐하면..
+
+Widget은 View에 대해서 async한 업데이트를 지원하지 않는다.
+
+그럼 어떻게 해?...
+
+> sync하게 다운 받거나 provider에서 다운받고 entry 넘기세요~
+
+애플 개발자의 조언이다ㅎ
+
+기존에는 sync하게 view에서 다운 받고 있었지만 이미지 두개를 순서대로 다운받고 뷰를 출력하자니 느렸다.
+
+그래서 provider 단에서 다운받기로 결정했다.
+
+여기서 기존 data 구조를 손봤고 entry가 뷰에 대한 정보를 가지고 있게 바꿔 주었다.
+
+entry가 UIImage를 가지고 있는게 썩 마음에 들지 않아 data를 가지고 있게끔 하고 싶었지만.. 캐싱도 하고 싶어 UIImage를 가지고 있게 했다. 왜냐하면 캐싱기능도 구현할 수 있지만 Kingfisher를 이용하여 조금 더 캐싱을 잘 하고 싶은 욕심도 있었기 때문이다..
+
+`KinfisherManager.shared.retreive`를 활용해서 이미지를 다운 받으면 completion에서 PassthroughSubject에게 send하는식으로 비동기 흐름을 구상해서 해결 할 수 있었다.
+
 
