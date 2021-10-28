@@ -28,3 +28,16 @@
 
 <img width="584" alt="KakaoTalk_Photo_2021-10-20-15-35-28" src="https://user-images.githubusercontent.com/41679458/138040576-ecb53ca8-5988-421d-8b2b-d8a19772b247.png">
 
+## 2021-10-28
+
+
+<img width="390" alt="Screen Shot 2021-10-28 at 10 23 02 AM" src="https://user-images.githubusercontent.com/41679458/139170137-be499856-9106-4a12-8217-8130f2faac7f.png"> 
+
+.
+
+<img width="394" alt="Screen Shot 2021-10-28 at 10 23 15 AM" src="https://user-images.githubusercontent.com/41679458/139170141-5bbc7779-be64-4af4-a25c-8303ccf2b52d.png">
+
+. 
+
+
+<img width="395" alt="Screen Shot 2021-10-28 at 10 23 28 AM" src="https://user-images.githubusercontent.com/41679458/139170146-c8e59f79-6176-46f1-9aeb-2a10aa6c95d5.png">
